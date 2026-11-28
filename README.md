@@ -34,6 +34,20 @@ you can track the case through to the money you actually recover.
 
 ---
 
+**PROPRIETARY PROJECT — ALL RIGHTS RESERVED**
+
+Copyright © 2026 Mohammed Haris Suhaib M.
+
+Quibillix is an independently developed, proprietary software project. Its original source code, algorithms, AI-agent workflows, system design, prompts, architecture, documentation, and other original materials are protected by applicable intellectual property laws.
+
+No permission is granted to copy, use, reproduce, modify, distribute, publish, commercialize, deploy, reverse engineer, or create derivative works from these materials without prior written authorization from the copyright holder.
+
+Viewing this repository or its documentation does not grant any right to use or exploit the project.
+
+All rights reserved.
+
+---
+
 ## Table of Contents
 
 - [Overview](#overview)
@@ -270,7 +284,7 @@ Quibillix/
 ├── .node-version                # Node 24 for Cloudflare builds
 ├── Logo.png                     # Source logo (run scripts/make-icons.py after changing it)
 ├── DESIGN.md                    # Colour, type and motion system
-├── LICENSE                      # MIT
+├── LICENSE                      # Proprietary — All Rights Reserved
 └── README.md
 ```
 
@@ -694,4 +708,4 @@ ESLint · Vite · vinext · Cloudflare Workers
 
 ---
 
-<p align="center"><strong>Quibillix © 2026</strong></p>
+<p align="center"><strong>Quibillix © 2026 Mohammed Haris Suhaib M. All Rights Reserved.</strong></p>
