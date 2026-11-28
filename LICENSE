@@ -1,21 +1,45 @@
-MIT License
+PROPRIETARY SOFTWARE NOTICE
+ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Quibillix contributors
+Copyright (c) 2026 Mohammed Haris Suhaib M.
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+PROJECT: QUIBILLIX
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Quibillix, including its original source code, application logic, software implementation, documentation, user interface designs, original graphics, prompts, workflows, configurations, evaluation materials, and other original materials contained in this repository (collectively, the "Proprietary Materials"), is proprietary software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+NO OPEN-SOURCE LICENSE OR GENERAL PERMISSION IS GRANTED.
+
+Unless expressly authorized in advance in writing by the copyright holder, no person or organization is permitted to:
+
+1. Copy, reproduce, duplicate, or extract the Proprietary Materials.
+2. Modify, adapt, translate, or create derivative works from them.
+3. Publish, distribute, redistribute, sublicense, sell, rent, lease, or commercially exploit them.
+4. Deploy, host, operate, or offer the software or any substantial part of it as a service or product.
+5. Incorporate the Proprietary Materials into another application, platform, software product, plugin, API, or AI agent.
+6. Use the Proprietary Materials or substantial portions of their implementation in competing or derivative products.
+7. Republish the project, or claim authorship or ownership of its original materials.
+8. Use the Proprietary Materials as training or fine-tuning material for AI or machine-learning models.
+9. Use the Quibillix name, logo, branding, or other project identifiers without written authorization.
+
+NO IMPLIED PERMISSION
+
+Viewing this repository does not grant a general license to use, copy, modify, distribute, commercialize, or otherwise exploit its Proprietary Materials.
+
+All rights not expressly granted in writing are reserved by the copyright holder.
+
+THIRD-PARTY MATERIALS
+
+This notice applies only to original materials for which the copyright holder owns or controls the relevant rights. Third-party libraries, dependencies, fonts, assets, and other third-party materials remain subject to their respective copyright notices and licenses.
+
+PERMISSIONS
+
+Any request for permission to use, reproduce, modify, distribute, or commercially exploit the Proprietary Materials must be submitted to the copyright holder and expressly approved in writing before such activity takes place.
+
+DISCLAIMER
+
+The Proprietary Materials are provided without warranty of any kind, to the maximum extent permitted by applicable law.
+
+This notice does not claim ownership of third-party materials or restrict rights that cannot legally be restricted.
+
+ALL RIGHTS RESERVED.
